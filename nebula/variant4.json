@@ -1,0 +1,21 @@
+{
+  "eventTitle": "Sensor Fog",
+  "eventDescription": "Visibility drops to near zero.",
+  "minStarDistance": 2,
+  "maxStarDistance": -1,
+  "mainSpritePath": "Events/Nebula/nebula",
+  "decisionTexts": ["Map the Fog", "Slip Past"],
+  "consequences": ["You sell navigation data.", "You save time but burn fuel."],
+  "decisions": [
+    { "outcomes": [
+        { "probability": 0.6, "resourceChanges": { "keys": ["currency"], "values": [3] }, "consequenceText": "You map the fog and sell the navigation data for good credits." },
+        { "probability": 0.4, "resourceChanges": { "keys": ["currency"], "values": [1] }, "consequenceText": "You acquire some navigation data with modest value." }
+      ]
+    },
+    { "outcomes": [
+        { "probability": 0.7, "resourceChanges": { "keys": ["fuel"], "values": [-1] }, "consequenceText": "You slip past the worst of it, burning a little fuel." },
+        { "probability": 0.3, "resourceChanges": { "keys": ["fuel"], "values": [-2] }, "consequenceText": "The fog forces a longer detour and you burn more fuel." }
+      ]
+    }
+  ]
+}

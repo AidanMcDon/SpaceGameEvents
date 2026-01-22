@@ -1,0 +1,18 @@
+{
+  "eventTitle": "Defense Grid",
+  "eventDescription": "Auto-turrets still guard the station.",
+  "minStarDistance": 2,
+  "maxStarDistance": -1,
+  "mainSpritePath": "Events/Stations/orbital_platform",
+  "decisionTexts": ["Hack the Grid", "Leave"],
+  "consequences": ["You gain fuel but risk damage.", "You leave the station behind."],
+  "decisions": [
+    { "outcomes": [
+        { "probability": 0.6, "resourceChanges": { "keys": ["fuel","hull"], "values": [3,-10] }, "consequenceText": "You siphon fuel from the grid but take heavy hits from defenses." },
+        { "probability": 0.4, "resourceChanges": { "keys": ["fuel","hull"], "values": [2,-20] }, "consequenceText": "The security system reacts violently—fuel gained but severe hull damage." }
+      ]
+    },
+
+    { "resourceChanges": { "keys": [], "values": [] } }
+  ]
+}

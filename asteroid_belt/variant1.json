@@ -1,0 +1,29 @@
+{
+  "eventTitle": "Asteroid Field - Variant A",
+  "eventDescription": "A dense, jagged field of asteroids."
+  ,"minStarDistance": 0,
+  "maxStarDistance": -1,
+  "mainSpritePath": "Events/Asteroids/asteroid_field",
+  "decisionTexts": ["Navigate Carefully", "Gun the Engines"],
+  "consequences": ["Only the bravest captains dare pilot an asteroid field on their own", "You speed through the field, but something might happen..."],
+  "decisions": [
+    { 
+      "minigame": {
+        "sceneName": "AsteroidMinigame",
+        "postSceneName": "PostMinigame",
+        "numberOfAsteroids": 6,
+        "gameTime": 5,
+        "asteroidHealthMax": 4,
+        "asteroidHealthMin": 1,
+        "asteroidHullChance": 0.1,
+        "asteroidPartChance": 0.1,
+        "asteroidDamage": 3
+      }
+    },
+    { "outcomes": [
+        { "probability": 0.6, "resourceChanges": { "keys": [], "values": [] }, "consequenceText": "You speed through safely with no damage." },
+        { "probability": 0.4, "resourceChanges": { "keys": ["hull"], "values": [-20] }, "consequenceText": "A chunk of rock smashes into your hull for heavy damage!" }
+      ]
+    }
+  ]
+}

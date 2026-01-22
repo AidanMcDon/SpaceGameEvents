@@ -1,0 +1,21 @@
+{
+  "eventTitle": "Sharp Wreckage",
+  "eventDescription": "Jagged wreckage litters the corridor.",
+  "minStarDistance": 2,
+  "maxStarDistance": -1,
+  "mainSpritePath": "Events/Debris/debris_field",
+  "decisionTexts": ["Salvage Carefully", "Bypass"],
+  "consequences": ["You gain parts but take light damage.", "You bypass and burn a little fuel."],
+  "decisions": [
+    { "outcomes": [
+        { "probability": 0.6, "resourceChanges": { "keys": ["parts","hull"], "values": [3,-5] }, "consequenceText": "You salvage useful parts but take light hull damage." },
+        { "probability": 0.4, "resourceChanges": { "keys": ["parts","hull"], "values": [1,-10] }, "consequenceText": "You find small parts but a sharp impact damages the hull heavily." }
+      ]
+    },
+    { "outcomes": [
+        { "probability": 0.7, "resourceChanges": { "keys": ["fuel"], "values": [-1] }, "consequenceText": "You bypass the wreckage at a small fuel cost." },
+        { "probability": 0.3, "resourceChanges": { "keys": ["fuel"], "values": [-2] }, "consequenceText": "The detour is longer than expected and costs more fuel." }
+      ]
+    }
+  ]
+}

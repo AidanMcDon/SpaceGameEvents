@@ -1,0 +1,22 @@
+{
+  "eventTitle": "Derelict Hull",
+  "eventDescription": "A drifting ship appears powered down.",
+  "minStarDistance": 2,
+  "maxStarDistance": -1,
+  "mainSpritePath": "Events/Ships/unknown_ship",
+  "decisionTexts": ["Board", "Salvage Fuel"],
+  "consequences": ["You recover valuable parts.", "You siphon fuel and depart."],
+  "decisions": [
+    { "outcomes": [
+        { "probability": 0.6, "resourceChanges": { "keys": ["parts"], "values": [3] }, "consequenceText": "Boarding yields intact parts — valuable salvage." },
+        { "probability": 0.4, "resourceChanges": { "keys": ["parts","hull"], "values": [1,-5] }, "consequenceText": "You find limited salvage but suffer damage during boarding." }
+      ]
+    },
+
+    { "outcomes": [
+        { "probability": 0.7, "resourceChanges": { "keys": ["fuel"], "values": [3] }, "consequenceText": "You siphon a generous supply of fuel from the derelict." },
+        { "probability": 0.3, "resourceChanges": { "keys": ["fuel"], "values": [1] }, "consequenceText": "Only a small amount of fuel is recoverable." }
+      ]
+    }
+  ]
+}

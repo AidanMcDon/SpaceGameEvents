@@ -1,0 +1,16 @@
+{
+  "eventTitle": "Distress Beacon - Variant A",
+  "eventDescription": "A faint distress beacon. Could be survivors or a trap.",
+  "minStarDistance": 1,
+  "maxStarDistance": -1,
+  "mainSpritePath": "Events/Beacons/distress_beacon",
+  "decisionTexts": ["Approach and Investigate", "Stand Off and Scan"],
+  "consequences": ["You approach and find survivors; you gain crew and supplies.", "You scan and find a derelict; salvage is limited."],
+  "decisions": [
+    { "resourceChanges": { "keys": ["crew", "currency"], "values": [5, 2] } },
+    { "resourceChanges": { "keys": ["parts"], "values": [2] } }
+  ],
+  "sceneObjects": [
+    { "type": "Prefab", "path": "Events/Prefabs/fighter", "slot": 2, "offset": { "x": 0, "y": 0, "z": 0 }, "rotation": 0, "scale": { "x": 1, "y": 1, "z": 1 } }
+  ]
+}

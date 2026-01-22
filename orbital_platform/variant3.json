@@ -1,0 +1,21 @@
+{
+  "eventTitle": "Silent Platform",
+  "eventDescription": "The station is dark, but power still hums.",
+  "minStarDistance": 1,
+  "maxStarDistance": -1,
+  "mainSpritePath": "Events/Stations/orbital_platform",
+  "decisionTexts": ["Scan First", "Dock Anyway"],
+  "consequences": ["You find salvage data.", "You gain parts but take damage."],
+  "decisions": [
+    { "outcomes": [
+        { "probability": 0.6, "resourceChanges": { "keys": ["currency"], "values": [2] }, "consequenceText": "You find valuable salvage data to sell." },
+        { "probability": 0.4, "resourceChanges": { "keys": ["currency"], "values": [1] }, "consequenceText": "You find small amounts of salvage data." }
+      ]
+    },
+    { "outcomes": [
+        { "probability": 0.6, "resourceChanges": { "keys": ["parts","hull"], "values": [2,-5] }, "consequenceText": "You salvage moderate parts but the station’s derelict systems cause light damage." },
+        { "probability": 0.4, "resourceChanges": { "keys": ["parts","hull"], "values": [1,-10] }, "consequenceText": "You salvage a little but suffer heavier damage while docking." }
+      ]
+    }
+  ]
+}

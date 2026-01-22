@@ -1,0 +1,13 @@
+{
+  "eventTitle": "Planet - Variant A",
+  "eventDescription": "A small, rocky planet appears on sensors.",
+  "minStarDistance": 0,
+  "maxStarDistance": -1,
+  "mainSpritePath": "",  
+  "decisionTexts": ["Scan the Planet", "Ignore and Move On"],
+  "consequences": ["Scanning reveals resources.", "You continue your journey."],
+  "decisions": [
+    { "resourceChanges": { "keys": ["parts"], "values": [2] } },
+    { "resourceChanges": { "keys": [], "values": [] } }
+  ]
+}

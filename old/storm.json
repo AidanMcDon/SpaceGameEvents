@@ -1,0 +1,22 @@
+{
+    "eventTitle": "Storm Ahead!",
+    "eventDescription": "A violent storm approaches your vessel. What do you do?",
+    "minStarDistance": 0,
+    "maxStarDistance": -1,
+    "decisionTexts": ["Push Through", "Take Shelter"],
+    "consequences": ["You lose health pushing through the storm.", "You safely wait out the storm, losing fuel."],
+    "decisions": [
+        {
+            "resourceChanges": {
+                "keys": ["hull"],
+                "values": [-20]
+            }
+        },
+        {
+            "resourceChanges": {
+                "keys": ["fuel"],
+                "values": [-3]
+            }
+        }
+    ]
+}

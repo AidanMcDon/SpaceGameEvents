@@ -1,0 +1,17 @@
+{
+  "eventTitle": "Cargo Drift",
+  "eventDescription": "Loose cargo crates float among the wreckage.",
+  "minStarDistance": 0,
+  "maxStarDistance": -1,
+  "mainSpritePath": "Events/Debris/debris_field",
+  "decisionTexts": ["Crack Crates", "Ignore"],
+  "consequences": ["You find fuel and trade goods.", "You move on unchanged."],
+  "decisions": [
+    { "outcomes": [
+        { "probability": 0.6, "resourceChanges": { "keys": ["fuel","currency"], "values": [2,2] }, "consequenceText": "You crack crates and salvage fuel and trade goods." },
+        { "probability": 0.4, "resourceChanges": { "keys": ["fuel","currency"], "values": [1,1] }, "consequenceText": "You find a few useful items and a small fuel cache." }
+      ]
+    },
+    { "resourceChanges": { "keys": [], "values": [] } }
+  ]
+}

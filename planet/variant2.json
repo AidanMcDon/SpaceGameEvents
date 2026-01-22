@@ -1,0 +1,18 @@
+{
+  "eventTitle": "Gas Giant Skim",
+  "eventDescription": "A massive gas giant offers a refuel opportunity.",
+  "minStarDistance": 0,
+  "maxStarDistance": -1,
+  "mainSpritePath": "",
+  "decisionTexts": ["Skim the Atmosphere", "Ignore"],
+  "consequences": ["You collect fuel but take minor damage.", "You stay on course."],
+  "decisions": [
+    { "outcomes": [
+        { "probability": 0.6, "resourceChanges": { "keys": ["fuel","hull"], "values": [3,-5] }, "consequenceText": "You skim the atmosphere and collect fuel, but the ship rocks and takes light damage." },
+        { "probability": 0.4, "resourceChanges": { "keys": ["fuel","hull"], "values": [1,-10] }, "consequenceText": "The atmosphere is violent; you scrape by and suffer heavier hull damage." }
+      ]
+    },
+    
+    { "resourceChanges": { "keys": [], "values": [] } }
+  ]
+}

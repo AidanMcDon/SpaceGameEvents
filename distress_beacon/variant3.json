@@ -1,0 +1,22 @@
+{
+  "eventTitle": "False Alarm Cache",
+  "eventDescription": "The beacon leads to a decoy and scattered supplies.",
+  "minStarDistance": 1,
+  "maxStarDistance": -1,
+  "mainSpritePath": "Events/Signals/distress_beacon",
+  "decisionTexts": ["Approach", "Mark and Leave"],
+  "consequences": ["You find fuel but take minor damage.", "You record the location."],
+  "decisions": [
+    { "outcomes": [
+        { "probability": 0.6, "resourceChanges": { "keys": ["fuel","hull"], "values": [2,-5] }, "consequenceText": "You salvage usable fuel but suffer light hull damage." },
+        { "probability": 0.4, "resourceChanges": { "keys": ["fuel","hull"], "values": [1,-10] }, "consequenceText": "The cache is booby-trapped and you take heavier damage while grabbing fuel." }
+      ]
+    },
+
+    { "outcomes": [
+        { "probability": 0.7, "resourceChanges": { "keys": ["currency"], "values": [1] }, "consequenceText": "You log the location and note a little value." },
+        { "probability": 0.3, "resourceChanges": { "keys": ["currency"], "values": [2] }, "consequenceText": "You find valuable signals data worth selling later." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "eventTitle": "Lonely Planet",
+  "eventDescription": "A solitary planet drifts in the starry void.",
+  "minStarDistance": 0,
+  "maxStarDistance": -1,
+  "mainSpritePath": "Events/Planets/sample_planet",
+  "decisionTexts": ["Scan the Surface", "Move On"],
+  "consequences": ["You gathered data.", "You fly past; nothing gained."],
+  "decisions": [
+    {
+      "resourceChanges": { "keys": ["currency"], "values": [5] }
+    },
+    {
+      "resourceChanges": { "keys": ["starDistance"], "values": [1] }
+    }
+  ],
+  "sceneObjects": [
+    {
+      "type": "Sprite",
+      "path": "Events/Planets/ring",
+      "slot": 1,
+      "offset": { "x": 0, "y": -0.5, "z": 0 },
+      "rotation": 0,
+      "scale": { "x": 1, "y": 1, "z": 1 }
+    },
+    {
+      "type": "Prefab",
+      "path": "Events/Prefabs/satellite_prefab",
+      "slot": 2,
+      "offset": { "x": 1, "y": 0, "z": 0 },
+      "rotation": 0,
+      "scale": { "x": 1, "y": 1, "z": 1 }
+    }
+  ]
+}

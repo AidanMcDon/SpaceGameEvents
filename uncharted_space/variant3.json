@@ -1,0 +1,17 @@
+{
+  "eventTitle": "Drift Cache",
+  "eventDescription": "A tiny cache beacon flickers on scanners.",
+  "minStarDistance": 1,
+  "maxStarDistance": -1,
+  "mainSpritePath": "Events/Space/uncharted",
+  "decisionTexts": ["Retrieve", "Ignore"],
+  "consequences": ["You recover fuel reserves.", "You proceed without change."],
+  "decisions": [
+    { "outcomes": [
+        { "probability": 0.7, "resourceChanges": { "keys": ["fuel"], "values": [3] }, "consequenceText": "You recover a substantial fuel cache." },
+        { "probability": 0.3, "resourceChanges": { "keys": ["fuel"], "values": [1] }, "consequenceText": "You salvage a small reserve of fuel." }
+      ]
+    },
+    { "resourceChanges": { "keys": [], "values": [] } }
+  ]
+}

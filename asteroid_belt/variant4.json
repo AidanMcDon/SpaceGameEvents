@@ -1,0 +1,23 @@
+{
+  "eventTitle": "Dense Cluster",
+  "eventDescription": "A tightly packed cluster blocks the path.",
+  "minStarDistance": 2,
+  "maxStarDistance": -1,
+  "mainSpritePath": "Events/Asteroids/asteroid_field",
+  "decisionTexts": ["Blast a Path", "Careful Drift"],
+  "consequences": ["Explosions clear a path but shake the hull.", "Slow drifting costs a little fuel."],
+  "decisions": [
+    { "outcomes": [
+        { "probability": 0.6, "resourceChanges": { "keys": ["explosives"], "values": [-2] }, "consequenceText": "You blast a clear path using explosives, some debris narrowly misses the ship." },
+        { "probability": 0.2, "resourceChanges": { "keys": ["explosives","parts"], "values": [-2,2] }, "consequenceText": "The blast uncovers salvageable parts among the rubble." },
+        { "probability": 0.2, "resourceChanges": { "keys": ["explosives","hull"], "values": [-2,-10] }, "consequenceText": "The explosion sets off a chain reaction of volatiles, youre lucky to escape with your life" }
+      ]
+    },
+
+    { "outcomes": [
+        { "probability": 0.7, "resourceChanges": { "keys": ["fuel"], "values": [-1] }, "consequenceText": "You drift carefully and consume a little fuel." },
+        { "probability": 0.3, "resourceChanges": { "keys": ["fuel"], "values": [-2] }, "consequenceText": "The drift takes longer than expected and costs more fuel." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "eventTitle": "Sparse Ice Belt",
+  "eventDescription": "A loose belt with pockets of ice.",
+  "minStarDistance": 0,
+  "maxStarDistance": -1,
+  "mainSpritePath": "Events/Asteroids/asteroid_field",
+  "decisionTexts": ["Harvest Ice", "Thread the Needle"],
+  "consequences": ["You collect ice and refine fuel.", "You avoid the larger rocks but scrape the hull."],
+  "decisions": [
+    { "outcomes": [
+        { "probability": 0.7, "resourceChanges": { "keys": ["fuel"], "values": [3] }, "consequenceText": "You collect a plentiful pocket of ice and refine it into fuel." },
+        { "probability": 0.3, "resourceChanges": { "keys": ["fuel","hull"], "values": [1,-5] }, "consequenceText": "You collect some ice but scrape the hull while harvesting." }
+      ]
+    },
+    { "outcomes": [
+        { "probability": 0.7, "resourceChanges": { "keys": ["hull"], "values": [-5] }, "consequenceText": "You thread through carefully but take light hull damage." },
+        { "probability": 0.3, "resourceChanges": { "keys": ["hull"], "values": [-15] }, "consequenceText": "A collision with a larger rock does heavy damage to your hull." }
+      ]
+    }
+  ]
+}

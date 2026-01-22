@@ -1,0 +1,23 @@
+{
+  "eventTitle": "Barren Icey World",
+  "eventDescription": "A barren rocky planet with accessible surface ice. before the sun was a dwarf, it likely had a thicker atmosphere and liquid water.",
+  "minStarDistance": 1,
+  "maxStarDistance": -1,
+  "mainSpritePath": "",
+  "decisionTexts": ["Harvest Ice", "Study from Orbit"],
+  "consequences": ["You refine extra fuel.", "You gather valuable data."],
+  "decisions": [
+    { "outcomes": [
+        { "probability": 0.4, "resourceChanges": { "keys": ["fuel"], "values": [2] }, "consequenceText": "You harvest ice and refine it into extra fuel." },
+        { "probability": 0.3, "resourceChanges": { "keys": ["fuel"], "values": [1] }, "consequenceText": "You collect a modest amount of ice for fuel." },
+        { "probability": 0.3, "resourceChanges": { "keys": ["parts", "fuel"], "values": [-1, 1] }, "consequenceText": "Your mining drill breaks against something made of forged metal within the ice. some fuel was still harvested" }
+      ]
+    },
+
+    { "outcomes": [
+        { "probability": 0.2, "resourceChanges": { "keys": ["currency"], "values": [20] }, "consequenceText": "Your orbital survey reveals massive structures beneath the ice. valuable data indeed." },
+        { "probability": 0.8, "resourceChanges": { "keys": ["currency"], "values": [3] }, "consequenceText": "Your survey produces a small but useful dataset." }
+      ]
+    }
+  ]
+}

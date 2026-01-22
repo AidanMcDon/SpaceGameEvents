@@ -1,0 +1,22 @@
+{
+  "eventTitle": "Fast Current Run",
+  "eventDescription": "Debris streams move quickly through the belt.",
+  "minStarDistance": 1,
+  "maxStarDistance": -1,
+  "mainSpritePath": "Events/Asteroids/asteroid_field",
+  "decisionTexts": ["Ride the Stream", "Detour"],
+  "consequences": ["You gain momentum and save fuel.", "The detour is safe but costs fuel."],
+  "decisions": [
+    { "outcomes": [
+        { "probability": 0.7, "resourceChanges": { "keys": ["fuel"], "values": [2] }, "consequenceText": "You ride the debris stream and save fuel thanks to momentum." },
+        { "probability": 0.3, "resourceChanges": { "keys": ["fuel","hull"], "values": [1,-5] }, "consequenceText": "The stream tosses you around; you save a bit of fuel but scrape the hull." }
+      ]
+    },
+    
+    { "outcomes": [
+        { "probability": 0.8, "resourceChanges": { "keys": ["fuel"], "values": [-1] }, "consequenceText": "You take a safe detour, costing a little fuel." },
+        { "probability": 0.2, "resourceChanges": { "keys": ["fuel"], "values": [-2] }, "consequenceText": "A longer detour costs more fuel than expected." }
+      ]
+    }
+  ]
+}

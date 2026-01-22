@@ -1,0 +1,20 @@
+{
+  "eventTitle": "Asteroid Belt",
+  "eventDescription": "A dense belt of asteroids. Navigation will be hazardous but there may be salvage.",
+  "minStarDistance": 0,
+  "maxStarDistance": -1,
+  "mainSpritePath": "Events/Asteroids/asteroid_field",
+  "decisionTexts": ["Navigate Carefully", "Gun the Engines"],
+  "consequences": [
+    "You pick your way through, avoiding major damage.",
+    "You speed through the field, but something might happen..."
+  ],
+  "decisions": [
+    { "resourceChanges": { "keys": ["fuel"], "values": [-1] } },
+    { "outcomes": [
+        { "probability": 0.5, "resourceChanges": { "keys": [], "values": [] }, "consequenceText": "You speed through safely with no damage." },
+        { "probability": 0.5, "resourceChanges": { "keys": ["hull"], "values": [-20] }, "consequenceText": "A chunk of rock smashes into your hull for heavy damage!" }
+      ]
+    }
+  ]
+}

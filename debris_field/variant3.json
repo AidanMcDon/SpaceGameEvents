@@ -1,0 +1,17 @@
+{
+  "eventTitle": "Fuel Tank Cluster",
+  "eventDescription": "A cluster of intact tanks drifts nearby.",
+  "minStarDistance": 1,
+  "maxStarDistance": -1,
+  "mainSpritePath": "Events/Debris/debris_field",
+  "decisionTexts": ["Siphon Fuel", "Leave"],
+  "consequences": ["You gain fuel but scrape the hull.", "You leave the tanks."],
+  "decisions": [
+    { "outcomes": [
+        { "probability": 0.7, "resourceChanges": { "keys": ["fuel","hull"], "values": [4,-5] }, "consequenceText": "You siphon abundant fuel but scrape the hull in the process." },
+        { "probability": 0.3, "resourceChanges": { "keys": ["fuel","hull"], "values": [2,-10] }, "consequenceText": "It’s risky—fuel recovered but the hull takes heavier damage." }
+      ]
+    },
+    { "resourceChanges": { "keys": [], "values": [] } }
+  ]
+}

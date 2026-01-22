@@ -1,0 +1,27 @@
+{
+  "eventTitle": "Aggressive Contact",
+  "eventDescription": "Weapons lock on from an unknown vessel.",
+  "minStarDistance": 1,
+  "maxStarDistance": -1,
+  "mainSpritePath": "Events/Ships/unknown_ship",
+  "decisionTexts": ["Evade", "Stand Ground"],
+  "consequences": ["You escape but burn fuel.", "Prepare for combat captain."],
+  "decisions": [
+    { "outcomes": [
+        { "probability": 0.7, "resourceChanges": { "keys": ["fuel"], "values": [-2] }, "consequenceText": "You spend fuel and manage to evade the threat." },
+        { "probability": 0.3, "resourceChanges": { "keys": ["fuel","hull"], "values": [-3,-5] }, "consequenceText": "You barely escape but take hull damage in the chase." }
+      ]
+    },
+    { "minigame": {
+        "sceneName": "CombatMinigame",
+        "postSceneName": "PostMinigame",
+        "enemyPrefabName": "EnemyShipSmall",
+        "enemyAttacks": [
+            { "type": "plasma", "frequency": 1.8, "enabled": true },
+            { "type": "rocket", "frequency": 8.0, "enabled": true },
+            { "type": "mining", "frequency": 3.0, "enabled": false }
+        ]
+      }
+    }
+  ]
+}

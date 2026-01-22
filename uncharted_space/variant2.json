@@ -1,0 +1,17 @@
+{
+  "eventTitle": "Quiet Expanse",
+  "eventDescription": "The void is calm, but worth a scan.",
+  "minStarDistance": 0,
+  "maxStarDistance": -1,
+  "mainSpritePath": "Events/Space/uncharted",
+  "decisionTexts": ["Search", "Move On"],
+  "consequences": ["You find minor valuables.", "You continue without delay."],
+  "decisions": [
+    { "outcomes": [
+        { "probability": 0.7, "resourceChanges": { "keys": ["currency","energy"], "values": [2,1] }, "consequenceText": "You find a cache of valuables and a small energy pickup." },
+        { "probability": 0.3, "resourceChanges": { "keys": ["currency","energy"], "values": [1,2] }, "consequenceText": "You recover some currency and a surprisingly strong energy source." }
+      ]
+    },
+    { "resourceChanges": { "keys": [], "values": [] } }
+  ]
+}

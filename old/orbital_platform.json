@@ -1,0 +1,16 @@
+{
+  "eventTitle": "Orbital Platform",
+  "eventDescription": "An abandoned or functioning orbital platform is in orbit. There could be trade goods or hazards.",
+  "minStarDistance": 2,
+  "maxStarDistance": -1,
+  "mainSpritePath": "Events/Platforms/orbital_platform",
+  "decisionTexts": ["Dock for Trade", "Investigate From Afar"],
+  "consequences": [
+    "You dock and find supplies.",
+    "You observe and avoid trouble."
+  ],
+  "decisions": [
+    { "resourceChanges": { "keys": ["currency", "fuel"], "values": [5, -1] } },
+    { "resourceChanges": { "keys": [], "values": [] } }
+  ]
+}

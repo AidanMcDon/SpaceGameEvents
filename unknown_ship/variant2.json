@@ -1,0 +1,21 @@
+{
+  "eventTitle": "Friendly Drifter",
+  "eventDescription": "A small ship requests trade.",
+  "minStarDistance": 0,
+  "maxStarDistance": -1,
+  "mainSpritePath": "Events/Ships/unknown_ship",
+  "decisionTexts": ["Trade for Fuel", "Swap Parts"],
+  "consequences": ["You gain fuel for credits.", "You trade parts for minor fuel."],
+  "decisions": [
+    { "outcomes": [
+        { "probability": 0.7, "resourceChanges": { "keys": ["fuel","currency"], "values": [4,-3] }, "consequenceText": "You trade credits for a generous fuel supply." },
+        { "probability": 0.3, "resourceChanges": { "keys": ["fuel","currency"], "values": [2,-2] }, "consequenceText": "You make a smaller trade for fuel at a fair price." }
+      ]
+    },
+    { "outcomes": [
+        { "probability": 0.7, "resourceChanges": { "keys": ["parts","fuel"], "values": [2,-1] }, "consequenceText": "You swap parts for a decent amount of fuel." },
+        { "probability": 0.3, "resourceChanges": { "keys": ["parts","fuel"], "values": [1,-2] }, "consequenceText": "You trade a few parts for a small fuel gain." }
+      ]
+    }
+  ]
+}

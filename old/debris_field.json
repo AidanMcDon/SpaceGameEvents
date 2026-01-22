@@ -1,0 +1,16 @@
+{
+  "eventTitle": "Debris Field",
+  "eventDescription": "Wreckage from a past battle floats here. Careful piloting may yield salvage.",
+  "minStarDistance": 0,
+  "maxStarDistance": -1,
+  "mainSpritePath": "Events/Debris/debris_field",
+  "decisionTexts": ["Slow and Search", "Ignore It"],
+  "consequences": [
+    "You find salvage and parts.",
+    "You leave the field intact and move on."
+  ],
+  "decisions": [
+    { "resourceChanges": { "keys": ["parts"], "values": [4] } },
+    { "resourceChanges": { "keys": ["starDistance"], "values": [1] } }
+  ]
+}

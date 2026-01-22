@@ -1,0 +1,21 @@
+{
+  "eventTitle": "Ion Storm",
+  "eventDescription": "Charged particles batter the ship.",
+  "minStarDistance": 0,
+  "maxStarDistance": -1,
+  "mainSpritePath": "Events/Nebula/nebula",
+  "decisionTexts": ["Push Through", "Reroute"],
+  "consequences": ["You take minor damage but gain data.", "You avoid the storm at a fuel cost."],
+  "decisions": [
+    { "outcomes": [
+        { "probability": 0.6, "resourceChanges": { "keys": ["hull","currency","energy"], "values": [-5,2,2] }, "consequenceText": "You push through the storm, taking light damage but collecting valuable data and energy." },
+        { "probability": 0.4, "resourceChanges": { "keys": ["hull","currency","energy"], "values": [-10,1,1] }, "consequenceText": "The storm hits hard; you take heavier damage but salvage some data." }
+      ]
+    },
+    { "outcomes": [
+        { "probability": 0.7, "resourceChanges": { "keys": ["fuel"], "values": [-1] } },
+        { "probability": 0.3, "resourceChanges": { "keys": ["fuel"], "values": [-2] } }
+      ]
+    }
+  ]
+}

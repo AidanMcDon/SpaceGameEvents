@@ -1,0 +1,18 @@
+{
+  "eventTitle": "Rich Gases",
+  "eventDescription": "Dense gases could be refined into fuel.",
+  "minStarDistance": 1,
+  "maxStarDistance": -1,
+  "mainSpritePath": "Events/Nebula/nebula",
+  "decisionTexts": ["Collect Gases", "Bypass"],
+  "consequences": ["You gain fuel but scrape the hull.", "You remain cautious."],
+  "decisions": [
+    { "outcomes": [
+        { "probability": 0.6, "resourceChanges": { "keys": ["fuel","hull"], "values": [2,-5] }, "consequenceText": "You gather rich gases and refine extra fuel, though your hull is grazed." },
+        { "probability": 0.4, "resourceChanges": { "keys": ["fuel","hull"], "values": [1,-10] }, "consequenceText": "An unstable pocket ruptures; you gain fuel but sustain heavier hull damage." }
+      ]
+    },
+
+    { "resourceChanges": { "keys": [], "values": [] } }
+  ]
+}

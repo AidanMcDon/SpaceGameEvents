@@ -1,0 +1,18 @@
+{
+  "eventTitle": "Volcanic World",
+  "eventDescription": "Volcanic activity makes landing dangerous.",
+  "minStarDistance": 2,
+  "maxStarDistance": -1,
+  "mainSpritePath": "",
+  "decisionTexts": ["Risk Landing", "Survey Orbit"],
+  "consequences": ["You find rare parts but might take damage.", "You sell survey data."],
+  "decisions": [
+    { "outcomes": [
+        { "probability": 0.5, "resourceChanges": { "keys": ["parts"], "values": [4] }, "consequenceText": "You find rare parts from a cleared ledge." },
+        { "probability": 0.5, "resourceChanges": { "keys": ["hull"], "values": [-15] }, "consequenceText": "A sudden volcanic eruption shatters your landing area and damages the hull." }
+      ]
+    },
+
+    { "resourceChanges": { "keys": ["currency"], "values": [3] } }
+  ]
+}

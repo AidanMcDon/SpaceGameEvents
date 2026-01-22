@@ -1,0 +1,18 @@
+{
+  "eventTitle": "Strange Signal",
+  "eventDescription": "A mysterious ping echoes from deep space.",
+  "minStarDistance": 2,
+  "maxStarDistance": -1,
+  "mainSpritePath": "Events/Space/uncharted",
+  "decisionTexts": ["Investigate", "Leave"],
+  "consequences": ["You might find parts, or take damage.", "You avoid the risk."],
+  "decisions": [
+    { "outcomes": [
+        { "probability": 0.5, "resourceChanges": { "keys": ["parts"], "values": [2] }, "consequenceText": "Your investigation yields salvageable parts." },
+        { "probability": 0.5, "resourceChanges": { "keys": ["hull"], "values": [-10] }, "consequenceText": "A sudden hazard cracks your hull during the investigation." }
+      ]
+    },
+
+    { "resourceChanges": { "keys": [], "values": [] } }
+  ]
+}

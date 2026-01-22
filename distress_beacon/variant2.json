@@ -1,0 +1,21 @@
+{
+  "eventTitle": "Beacon Whisper",
+  "eventDescription": "A faint distress signal repeats in bursts.",
+  "minStarDistance": 0,
+  "maxStarDistance": -1,
+  "mainSpritePath": "Events/Signals/distress_beacon",
+  "decisionTexts": ["Answer the Call", "Log the Signal"],
+  "consequences": ["You guide survivors to safety.", "You store the data for later."],
+  "decisions": [
+    { "outcomes": [
+        { "probability": 0.7, "resourceChanges": { "keys": ["crew","fuel"], "values": [2,-1] }, "consequenceText": "You rescue several survivors; they join your crew, but it costs some fuel." },
+        { "probability": 0.3, "resourceChanges": { "keys": ["crew","fuel"], "values": [1,-2] }, "consequenceText": "You manage to save a few, but the rescue burns extra fuel." }
+      ]
+    },
+    { "outcomes": [
+        { "probability": 0.8, "resourceChanges": { "keys": ["currency"], "values": [3] }, "consequenceText": "You sell the recorded signal data for good credits." },
+        { "probability": 0.2, "resourceChanges": { "keys": ["currency"], "values": [1] }, "consequenceText": "You archive the signal; it yields minor value later." }
+      ]
+    }
+  ]
+}

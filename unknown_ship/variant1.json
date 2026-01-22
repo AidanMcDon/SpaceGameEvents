@@ -1,0 +1,16 @@
+{
+  "eventTitle": "Unknown Ship - Variant A",
+  "eventDescription": "A ship with no transponder traces is nearby.",
+  "minStarDistance": 3,
+  "maxStarDistance": -1,
+  "mainSpritePath": "",
+  "decisionTexts": ["Hail the Ship", "Prepare for Combat"],
+  "consequences": ["They respond and trade; you gain supplies.", "Combat occurs and you may take damage."],
+  "decisions": [
+    { "resourceChanges": { "keys": ["currency"], "values": [3] } },
+    { "resourceChanges": { "keys": ["hull"], "values": [-20] } }
+  ],
+  "sceneObjects": [
+    { "type": "Prefab", "path": "Events/Prefabs/fighter", "slot": 2, "offset": { "x": 0, "y": 0, "z": 0 }, "rotation": 0, "scale": { "x": 1, "y": 1, "z": 1 } }
+  ]
+}

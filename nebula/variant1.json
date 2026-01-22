@@ -1,0 +1,13 @@
+{
+  "eventTitle": "Nebula - Variant A",
+  "eventDescription": "A colorful nebula blankets the area.",
+  "minStarDistance": 2,
+  "maxStarDistance": -1,
+  "mainSpritePath": "Events/Nebula/nebula_1",
+  "decisionTexts": ["Ghost Through", "Reroute"],
+  "consequences": ["You brave the nebula and lose a bit of fuel but gain research data.", "You avoid it and take longer."],
+  "decisions": [
+    { "resourceChanges": { "keys": ["fuel","currency"], "values": [-2,2] } },
+    { "resourceChanges": { "keys": ["starDistance"], "values": [1] } }
+  ]
+}

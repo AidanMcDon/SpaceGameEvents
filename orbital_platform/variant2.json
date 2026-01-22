@@ -1,0 +1,21 @@
+{
+  "eventTitle": "Trader Hub",
+  "eventDescription": "An active platform offers trade services.",
+  "minStarDistance": 0,
+  "maxStarDistance": -1,
+  "mainSpritePath": "Events/Stations/orbital_platform",
+  "decisionTexts": ["Buy Fuel", "Sell Parts"],
+  "consequences": ["You refuel at a price.", "You sell parts for credits."],
+  "decisions": [
+    { "outcomes": [
+        { "probability": 0.7, "resourceChanges": { "keys": ["fuel","currency"], "values": [5,-4] }, "consequenceText": "You refuel fully but pay a steep price." },
+        { "probability": 0.3, "resourceChanges": { "keys": ["fuel","currency"], "values": [3,-3] }, "consequenceText": "You refuel moderately for a fair price." }
+      ]
+    },
+    { "outcomes": [
+        { "probability": 0.7, "resourceChanges": { "keys": ["parts","currency"], "values": [-2,4] }, "consequenceText": "You sell spare parts for a good sum." },
+        { "probability": 0.3, "resourceChanges": { "keys": ["parts","currency"], "values": [-1,2] }, "consequenceText": "You offload a few parts for some credits." }
+      ]
+    }
+  ]
+}

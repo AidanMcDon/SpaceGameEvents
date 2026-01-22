@@ -1,0 +1,16 @@
+{
+  "eventTitle": "Uncharted Space",
+  "eventDescription": "Completely unknown territory — anything could be out here.",
+  "minStarDistance": 4,
+  "maxStarDistance": -1,
+  "mainSpritePath": "",
+  "decisionTexts": ["Explore", "Proceed with Caution"],
+  "consequences": [
+    "You discover an unusual anomaly.",
+    "You move on safely but learn little."
+  ],
+  "decisions": [
+    { "resourceChanges": { "keys": ["currency"], "values": [5] } },
+    { "resourceChanges": { "keys": [], "values": [] } }
+  ]
+}

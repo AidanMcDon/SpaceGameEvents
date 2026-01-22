@@ -1,0 +1,22 @@
+{
+  "eventTitle": "Desperate Shuttle",
+  "eventDescription": "A shuttle offers help in exchange for fuel.",
+  "minStarDistance": 2,
+  "maxStarDistance": -1,
+  "mainSpritePath": "Events/Signals/distress_beacon",
+  "decisionTexts": ["Rescue Crew", "Trade for Fuel"],
+  "consequences": ["You gain crew but spend fuel.", "You gain fuel at a cost."],
+  "decisions": [
+    { "outcomes": [
+        { "probability": 0.7, "resourceChanges": { "keys": ["crew","fuel"], "values": [3,-2] }, "consequenceText": "You rescue a crew and bring them aboard; fuel is used to make the rescue possible." },
+        { "probability": 0.3, "resourceChanges": { "keys": ["crew","fuel"], "values": [1,-3] }, "consequenceText": "Only a few survivors could be saved and it cost extra fuel." }
+      ]
+    },
+
+    { "outcomes": [
+        { "probability": 0.7, "resourceChanges": { "keys": ["fuel","currency"], "values": [3,-2] }, "consequenceText": "You refuel through trade; it costs some credits but you're topped up." },
+        { "probability": 0.3, "resourceChanges": { "keys": ["fuel","currency"], "values": [2,-3] }, "consequenceText": "You make a direct trade for fuel but the price is steep." }
+      ]
+    }
+  ]
+}
